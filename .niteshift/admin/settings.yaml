@@ -1,0 +1,12 @@
+version: 1
+additionalRepositories:
+  - repository: niteshift-demos/grafana
+  - repository: niteshift-demos/deep-swe
+  - repository: niteshift-demos/nycheroes
+  - repository: niteshift-demos/plane
+  - repository: niteshift-demos/umami
+scripts:
+  setup: ../setup
+  resume: ../resume
+serviceDefinitions:
+  - ../services.yaml
